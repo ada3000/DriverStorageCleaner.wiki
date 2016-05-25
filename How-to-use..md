@@ -12,3 +12,5 @@ I use window utility pnputil.exe to find and remove oem drivers.
 
 Target folder: %windir%\System32\DriverStore\FileRepository. 
 This folder increase self size with windows/drivers updates.
+
+In my case I reduce this folder size from 25GB to 1.4GB :)
