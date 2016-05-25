@@ -9,5 +9,6 @@ Usage:
 How it works:
 
 I use window utility pnputil.exe to find and remove oem drivers.
+
 Target folder: %windir%\System32\DriverStore\FileRepository. 
 This folder increase self size with windows/drivers updates.
